@@ -1,4 +1,4 @@
-# Warehouse Safety Video Intelligence (VLM-assisted)
+# VLM-Assisted Video Understanding for Safety Risk Assessment
 
 > Turns raw warehouse / operational video into structured safety events,
 > interpretable risk levels, and a business-readable report — so safety teams can
